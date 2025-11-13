@@ -1,0 +1,5 @@
+{
+  "name": "KOSON",
+  "description": "A chat application powered by the Gemini API, designed to simulate a conversation with an AI named KOSON, who acts like a next-generation assistant.",
+  "requestFramePermissions": []
+}
